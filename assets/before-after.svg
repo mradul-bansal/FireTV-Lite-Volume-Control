@@ -1,0 +1,334 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <!-- Background gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="25%" cy="55%" r="35%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="76%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card surfaces -->
+    <linearGradient id="cardBefore" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141B2D" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F1524" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="cardAfter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132238" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#101B2E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1626" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="cardAfterRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.50"/>
+    </linearGradient>
+
+    <!-- Remote body gradient -->
+    <linearGradient id="remoteBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D323B"/>
+      <stop offset="35%" stop-color="#1D2128"/>
+      <stop offset="100%" stop-color="#111419"/>
+    </linearGradient>
+    <linearGradient id="remoteEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="dpadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A2F38"/>
+      <stop offset="100%" stop-color="#161920"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353B47"/>
+      <stop offset="100%" stop-color="#22262F"/>
+    </linearGradient>
+
+    <!-- Liquid Glass HUD gradients -->
+    <linearGradient id="tvBackdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="40%" stop-color="#312E81"/>
+      <stop offset="78%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="glassBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242B38" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#151A24" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#1B2230" stop-opacity="0.60"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#E2F1FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="35%" stop-color="#D6ECFF" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#CAE6FF" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="sliderFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <!-- Drop shadows -->
+    <filter id="remoteShadow" x="-25%" y="-10%" width="150%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="hudShadow" x="-15%" y="-30%" width="130%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="cyanGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="redGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="tvClip">
+      <rect x="0" y="0" width="330" height="205" rx="14"/>
+    </clipPath>
+    <clipPath id="hudPillClip">
+      <rect x="35" y="136" width="260" height="46" rx="23"/>
+    </clipPath>
+
+    <!-- Reusable Fire TV Stick Lite/HD Remote silhouette -->
+    <g id="firetv-remote">
+      <!-- Body -->
+      <rect x="0" y="0" width="156" height="476" rx="28" fill="url(#remoteBody)" stroke="url(#remoteEdge)" stroke-width="1.5"/>
+      <!-- Mic pinhole -->
+      <circle cx="78" cy="18" r="2.2" fill="#0B0D11"/>
+      <!-- Alexa blue button -->
+      <circle cx="78" cy="48" r="14" fill="#0EA5E9"/>
+      <circle cx="78" cy="48" r="8.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+      <path d="M 74 56 L 78 59 L 81 55" fill="#FFFFFF"/>
+
+      <!-- Circular D-Pad -->
+      <circle cx="78" cy="128" r="46" fill="url(#dpadGrad)" stroke="#3B4250" stroke-width="1.4"/>
+      <circle cx="78" cy="128" r="22" fill="#181C23" stroke="#2D3340" stroke-width="1.2"/>
+      <!-- Subtle directional pips -->
+      <circle cx="78" cy="92" r="2" fill="#525B6B"/>
+      <circle cx="78" cy="164" r="2" fill="#525B6B"/>
+      <circle cx="42" cy="128" r="2" fill="#525B6B"/>
+      <circle cx="114" cy="128" r="2" fill="#525B6B"/>
+
+      <!-- Row 1: Back, Home, Menu -->
+      <circle cx="38" cy="204" r="14.5" fill="url(#btnGrad)"/>
+      <path d="M 41 201 L 34 201 L 36.5 198.5 M 34 201 L 36.5 203.5 M 35 201 L 41 201 C 43 201 44 202.5 44 204 C 44 205.5 43 207 41 207 L 36 207" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <circle cx="78" cy="204" r="14.5" fill="url(#btnGrad)"/>
+      <path d="M 72 204.5 L 78 199 L 84 204.5 M 74 203.5 L 74 209 L 82 209 L 82 203.5" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <circle cx="118" cy="204" r="14.5" fill="url(#btnGrad)"/>
+      <line x1="112" y1="200" x2="124" y2="200" stroke="#CBD5E1" stroke-width="1.7" stroke-linecap="round"/>
+      <line x1="112" y1="204" x2="124" y2="204" stroke="#CBD5E1" stroke-width="1.7" stroke-linecap="round"/>
+      <line x1="112" y1="208" x2="124" y2="208" stroke="#CBD5E1" stroke-width="1.7" stroke-linecap="round"/>
+
+      <!-- Row 2: Rewind (38,248), Play/Pause (78,248), Fast Forward (118,248) -->
+      <circle cx="38" cy="248" r="15.5" fill="url(#btnGrad)"/>
+      <polygon points="38,243 32,248 38,253" fill="#F1F5F9"/>
+      <polygon points="44,243 38,248 44,253" fill="#F1F5F9"/>
+
+      <circle cx="78" cy="248" r="15.5" fill="url(#btnGrad)"/>
+      <polygon points="72,243.5 78.5,248 72,252.5" fill="#CBD5E1"/>
+      <rect x="80.5" y="243.8" width="2.2" height="8.4" rx="0.8" fill="#CBD5E1"/>
+      <rect x="84.3" y="243.8" width="2.2" height="8.4" rx="0.8" fill="#CBD5E1"/>
+
+      <circle cx="118" cy="248" r="15.5" fill="url(#btnGrad)"/>
+      <polygon points="112,243 118,248 112,253" fill="#F1F5F9"/>
+      <polygon points="118,243 124,248 118,253" fill="#F1F5F9"/>
+
+      <!-- Guide button -->
+      <circle cx="78" cy="292" r="14" fill="url(#btnGrad)"/>
+      <rect x="71.5" y="287.5" width="13" height="9" rx="1.8" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="75" y1="284.5" x2="78" y2="287.5" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="81" y1="284.5" x2="78" y2="287.5" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round"/>
+
+      <!-- App shortcut buttons -->
+      <rect x="20" y="330" width="54" height="22" rx="11" fill="#0284C7"/>
+      <text x="47" y="344.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">prime video</text>
+
+      <rect x="82" y="330" width="54" height="22" rx="11" fill="#F8FAFC"/>
+      <text x="109" y="344.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif" font-size="9.5" font-weight="800" fill="#DC2626">NETFLIX</text>
+
+      <rect x="20" y="362" width="54" height="22" rx="11" fill="#2A303C"/>
+      <text x="47" y="376.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif" font-size="9" font-weight="700" fill="#E2E8F0">APPS</text>
+
+      <rect x="82" y="362" width="54" height="22" rx="11" fill="#2A303C"/>
+      <text x="109" y="376.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif" font-size="8" font-weight="700" fill="#38BDF8">music</text>
+
+      <!-- Subtle firetv debossed wordmark -->
+      <text x="78" y="440" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#374151" letter-spacing="0.5">firetv</text>
+    </g>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#glowLeft)"/>
+  <rect width="1600" height="900" fill="url(#glowRight)"/>
+
+  <!-- Header -->
+  <text x="800" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif" font-size="38" font-weight="700" fill="#F8FAFC" letter-spacing="-0.6">Fire TV Stick Lite / HD — Volume Control</text>
+  <text x="800" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="18" font-weight="400" fill="#94A3B8">Remap rarely used Rewind &amp; Fast Forward buttons into smooth 1% volume control with an Apple Liquid Glass HUD</text>
+
+  <!-- ==================== LEFT CARD: BEFORE ==================== -->
+  <rect x="52" y="144" width="668" height="704" rx="28" fill="url(#cardBefore)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- BEFORE Badge -->
+  <rect x="88" y="178" width="104" height="32" rx="16" fill="#EF4444" fill-opacity="0.16" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="140" y="199" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13" font-weight="700" fill="#FCA5A5" letter-spacing="1.2">BEFORE</text>
+  <text x="208" y="200" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="20" font-weight="600" fill="#E2E8F0">Stock Fire TV Stick Lite / HD</text>
+
+  <!-- Left Remote -->
+  <g transform="translate(308, 248)">
+    <use href="#firetv-remote"/>
+    <!-- Crisp red highlight rings on Rewind & Fast Forward -->
+    <circle cx="38" cy="248" r="22" fill="#EF4444" fill-opacity="0.16"/>
+    <circle cx="38" cy="248" r="18.5" fill="none" stroke="#F87171" stroke-width="2.2" stroke-dasharray="4 3"/>
+    <circle cx="118" cy="248" r="22" fill="#EF4444" fill-opacity="0.16"/>
+    <circle cx="118" cy="248" r="18.5" fill="none" stroke="#F87171" stroke-width="2.2" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- Left callout: Rewind -->
+  <line x1="326" y1="496" x2="262" y2="496" stroke="#F87171" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="262" cy="496" r="3.5" fill="#F87171"/>
+  <rect x="88" y="464" width="170" height="64" rx="14" fill="#1E2433" stroke="#334155" stroke-width="1"/>
+  <text x="173" y="491" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="15" font-weight="600" fill="#F1F5F9">Rewind (&lt;&lt;)</text>
+  <text x="173" y="513" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#94A3B8">Rarely used</text>
+
+  <!-- Right callout: Fast Forward -->
+  <line x1="446" y1="496" x2="510" y2="496" stroke="#F87171" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="510" cy="496" r="3.5" fill="#F87171"/>
+  <rect x="514" y="464" width="174" height="64" rx="14" fill="#1E2433" stroke="#334155" stroke-width="1"/>
+  <text x="601" y="491" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="15" font-weight="600" fill="#F1F5F9">Fast Forward (&gt;&gt;)</text>
+  <text x="601" y="513" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#94A3B8">Rarely used</text>
+
+  <!-- Bottom Limitation Pills (Before) -->
+  <rect x="88" y="758" width="286" height="54" rx="14" fill="#EF4444" fill-opacity="0.10" stroke="#EF4444" stroke-opacity="0.30" stroke-width="1"/>
+  <text x="231" y="782" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="600" fill="#FCA5A5">No Dedicated Volume Keys</text>
+  <text x="231" y="801" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" fill="#94A3B8">Must reach for separate TV remote</text>
+
+  <rect x="390" y="758" width="294" height="54" rx="14" fill="#EF4444" fill-opacity="0.10" stroke="#EF4444" stroke-opacity="0.30" stroke-width="1"/>
+  <text x="537" y="782" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="600" fill="#FCA5A5">Fixed HDMI Audio (15/15)</text>
+  <text x="537" y="801" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" fill="#94A3B8">Fire OS locks system media volume</text>
+
+  <!-- ==================== CENTER ARROW ==================== -->
+  <circle cx="800" cy="496" r="34" fill="#0F172A" stroke="url(#arrowGrad)" stroke-width="2.5"/>
+  <path d="M 788 496 L 812 496 M 804 487 L 813 496 L 804 505" fill="none" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="800" y="552" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">1-MIN ADB</text>
+
+  <!-- ==================== RIGHT CARD: AFTER ==================== -->
+  <rect x="880" y="144" width="668" height="704" rx="28" fill="url(#cardAfter)" stroke="url(#cardAfterRim)" stroke-width="1.6"/>
+
+  <!-- AFTER Badge -->
+  <rect x="916" y="178" width="96" height="32" rx="16" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="964" y="199" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">AFTER</text>
+  <text x="1028" y="200" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="20" font-weight="600" fill="#F8FAFC">With FireTV Volume Remapper</text>
+
+  <!-- Right Remote (shifted left inside right card so TV HUD sits cleanly beside it) -->
+  <g transform="translate(958, 248)">
+    <use href="#firetv-remote"/>
+    <!-- Luminous indigo & cyan highlight rings on Rewind & Fast Forward -->
+    <circle cx="38" cy="248" r="23" fill="#818CF8" fill-opacity="0.22"/>
+    <circle cx="38" cy="248" r="18.5" fill="none" stroke="#818CF8" stroke-width="2.6"/>
+    <circle cx="118" cy="248" r="23" fill="#38BDF8" fill-opacity="0.22"/>
+    <circle cx="118" cy="248" r="18.5" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  </g>
+
+  <!-- TV Preview with Apple Liquid Glass Volume HUD -->
+  <g transform="translate(1176, 250)">
+    <!-- TV Outer Bezel -->
+    <rect x="-8" y="-8" width="346" height="221" rx="20" fill="#090D16" stroke="#334155" stroke-width="1.5"/>
+    <!-- TV Screen -->
+    <g clip-path="url(#tvClip)">
+      <rect x="0" y="0" width="330" height="205" fill="url(#tvBackdrop)"/>
+      <!-- Ambient cinema bokeh circles inside TV screen -->
+      <circle cx="75" cy="60" r="78" fill="#38BDF8" fill-opacity="0.22"/>
+      <circle cx="265" cy="52" r="90" fill="#A855F7" fill-opacity="0.26"/>
+      <circle cx="170" cy="145" r="75" fill="#F472B6" fill-opacity="0.16"/>
+      <text x="165" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" fill-opacity="0.78" letter-spacing="1.4">APPLE LIQUID GLASS HUD</text>
+      <text x="165" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" fill="#CBD5E1" fill-opacity="0.65">Floats smoothly over any app &amp; auto-hides</text>
+
+      <!-- Exact Apple Liquid Glass Volume Pill -->
+      <g filter="url(#hudShadow)">
+        <rect x="35" y="136" width="260" height="46" rx="23" fill="url(#glassBody)"/>
+        <g clip-path="url(#hudPillClip)">
+          <rect x="37" y="137" width="256" height="24" rx="18" fill="url(#glassSheen)"/>
+        </g>
+        <rect x="35.8" y="136.8" width="258.4" height="44.4" rx="22.2" fill="none" stroke="url(#glassRim)" stroke-width="1.3"/>
+
+        <!-- Speaker Icon (2 waves for 68%) -->
+        <polygon points="52,156 56,156 61,151.5 61,166.5 56,162 52,162" fill="#F8FAFC"/>
+        <path d="M 65 154.8 A 6.2 6.2 0 0 1 65 163.2" fill="none" stroke="#EEF6FF" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M 68.5 151.8 A 10 10 0 0 1 68.5 166.2" fill="none" stroke="#EEF6FF" stroke-opacity="0.82" stroke-width="1.8" stroke-linecap="round"/>
+
+        <!-- Recessed Track + Luminous Pearlescent Fill (68%) -->
+        <rect x="83" y="155" width="166" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.7"/>
+        <rect x="83" y="155" width="113" height="8" rx="4" fill="url(#sliderFill)"/>
+
+        <!-- Numeric Readout -->
+        <text x="278" y="164" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14.5" font-weight="600" fill="#F8FAFC">68</text>
+      </g>
+    </g>
+    <!-- TV Stand -->
+    <rect x="122" y="213" width="86" height="6" rx="3" fill="#334155"/>
+    <rect x="98" y="219" width="134" height="5" rx="2.5" fill="#1E293B"/>
+  </g>
+
+  <!-- Remapped Button Callout Cards (Right side below TV) -->
+  <!-- Connector from Fast Forward (1076, 496) -->
+  <path d="M 1096 496 L 1138 496 L 1138 544 L 1170 544" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="1170" cy="544" r="4" fill="#38BDF8"/>
+
+  <!-- Card 1: Fast Forward -> Volume Up -->
+  <rect x="1174" y="508" width="336" height="72" rx="16" fill="#0F233A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="1190" y="524" width="40" height="40" rx="12" fill="#38BDF8" fill-opacity="0.18"/>
+  <text x="1210" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="16" font-weight="800" fill="#7DD3FC">&gt;&gt;</text>
+  <text x="1244" y="539" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Volume Up (+1%)</text>
+  <text x="1244" y="561" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#94A3B8">Tap for +1%  ·  Press &amp; hold to ramp</text>
+
+  <!-- Connector from Rewind (996, 496) routed cleanly around left & below remote -->
+  <path d="M 974 496 L 926 496 L 926 738 L 1144 738 L 1144 634 L 1170 634" fill="none" stroke="#818CF8" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="1170" cy="634" r="4" fill="#818CF8"/>
+
+  <!-- Card 2: Rewind -> Volume Down -->
+  <rect x="1174" y="598" width="336" height="72" rx="16" fill="#171C3A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="1190" y="614" width="40" height="40" rx="12" fill="#818CF8" fill-opacity="0.18"/>
+  <text x="1210" y="640" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="16" font-weight="800" fill="#C7D2FE">&lt;&lt;</text>
+  <text x="1244" y="629" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Volume Down (-1%)</text>
+  <text x="1244" y="651" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#94A3B8">Tap for -1%  ·  Hold down to mute (0%)</text>
+
+  <!-- Bottom Feature Pills (After) -->
+  <rect x="916" y="758" width="188" height="54" rx="14" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="1010" y="782" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13.5" font-weight="600" fill="#7DD3FC">1% Precision + Hold</text>
+  <text x="1010" y="801" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">Logarithmic dB curve</text>
+
+  <rect x="1116" y="758" width="212" height="54" rx="14" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="1222" y="782" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13.5" font-weight="600" fill="#7DD3FC">Works Across All Apps</text>
+  <text x="1222" y="801" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">YouTube, Netflix, Prime, Apple TV</text>
+
+  <rect x="1340" y="758" width="172" height="54" rx="14" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="1426" y="782" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13.5" font-weight="600" fill="#7DD3FC">Zero Ads · MIT</text>
+  <text x="1426" y="801" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#94A3B8">25 KB lightweight APK</text>
+</svg>
